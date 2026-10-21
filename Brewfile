@@ -1,6 +1,5 @@
 tap "abue-ammar/tinycast"
 tap "durklas0x/tap"
-tap "nikitabobko/tap"
 # Container runtimes on MacOS (and Linux) with minimal setup
 brew "colima"
 # Pack, ship and run any application as a lightweight container
@@ -19,12 +18,10 @@ brew "stow"
 brew "xcode-build-server"
 # Generate your Xcode project from a spec file and your folder structure
 brew "xcodegen"
-# AeroSpace is an i3-like tiling window manager for macOS
-cask "nikitabobko/tap/aerospace", trusted: true
 # Image editing and design software
 cask "affinity"
-# Display management tool
-cask "betterdisplay"
+# Screen capturing and editing tool
+cask "bettershot"
 # Elegant Facebook Messenger desktop app
 cask "durklas0x/tap/caprine", trusted: true
 # Terminal-based AI coding assistant
@@ -33,6 +30,8 @@ cask "claude-code"
 cask "codex"
 # Menu bar app for tracking agentic coding limits and usage
 cask "codexbar"
+# Menu bar display manager: DDC brightness, HiDPI, presets, virtual displays
+cask "crisp"
 # Voice and text chat software
 cask "discord"
 # Drag and drop file shelf
@@ -45,10 +44,10 @@ cask "ghostty"
 cask "moonlight"
 # App to write, plan, collaborate, and get organised
 cask "notion"
+# Local-first alternative to Logitech Options+ for HID++ devices
+cask "openlogi"
 # Minecraft launcher
 cask "prismlauncher"
-# Finder's little sidekick with an editable path bar and quick folder actions
-cask "durklas0x/tap/robin", trusted: true
 # Tool that provides consistent, highly configurable symbols for apps
 cask "sf-symbols"
 # Music streaming service
@@ -63,8 +62,6 @@ cask "swish"
 cask "abue-ammar/tinycast/tinycast", trusted: true
 # Open-source code editor
 cask "visual-studio-code"
-# Menu bar toolkit with keep-awake, system monitor and volume mixer
-cask "vorssaint"
 # Native desktop client for WhatsApp
 cask "whatsapp"
 # Gecko based web browser
@@ -76,6 +73,7 @@ vscode "antfu.theme-vitesse"
 vscode "anthropic.claude-code"
 vscode "astro-build.astro-vscode"
 vscode "bradlc.vscode-tailwindcss"
+vscode "esbenp.prettier-vscode"
 vscode "github.vscode-github-actions"
 vscode "jebbs.plantuml"
 vscode "llvm-vs-code-extensions.lldb-dap"
